@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Yash 👋
 
-<!--
-**Yashjuly/Yashjuly** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Software Engineer from Aurangabad, India, focused on building data-driven backend systems.
 
-Here are some ideas to get you started:
+## What I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Languages:** Java, Python, SQL
+- **Focus:** Backend development, databases, data structures & algorithms
+
+## What I'm working on
+
+- 🧠 Practicing DSA in Java, in my [DSA](https://github.com/Yashjuly/DSA) repo
+- 🛠️ Building backend projects with Java and SQL (coming soon)
+- 📚 Learning how to design clean APIs and efficient database schemas
+
+## Let's connect
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/yash-talekar-535809218)
+- 📍 Aurangabad, Maharashtra, India
+
+Open to internships, collaboration, and learning from other developers.
